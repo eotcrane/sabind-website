@@ -13,6 +13,10 @@ industries.html   Industries
 areas.html        Areas we serve (Jamshedpur localities + Jharkhand + Barbil/Joda)
 service.html      Service and spares (AMC comparison, FAQ)
 contact.html      Contact us (enquiry form, map)
+*-jamshedpur.html 14 product pages, one per product, each targeting
+                  "[product] in Jamshedpur" (specs, local uses, options, FAQ,
+                  Product + FAQ schema). Linked from the catalogue, the home
+                  page selector and the industry pages.
 404.html          Not-found page
 sitemap.xml       Submit this in Google Search Console
 robots.txt        Allows all crawlers, points to the sitemap
@@ -21,6 +25,10 @@ css/style.css     All styles. Colours and fonts are set at the top.
 js/main.js        Menu, crane animation, product selector, filter, form checks
 fonts/            Big Shoulders Display and Hanken Grotesk (open licences included)
 images/           Product line drawings, favicon, logo.png, og-image.png (share preview)
+
+Product pages: the capacity, span and lift figures in the "At a glance"
+tables are typical ranges for each product class. Check them against the
+manufacturer's current catalogue and correct any that differ.
 
 Local SEO built in
 ------------------
