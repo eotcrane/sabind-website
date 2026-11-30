@@ -467,6 +467,35 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .card-links { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: auto; padding-top: 16px; }
 .card-links a { min-height: 44px; display: inline-flex; align-items: center; }
 
+/* Hub pages -------------------------------------------------------------- */
+.hub-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px 64px; align-items: start; padding: clamp(40px, 5vw, 64px) 0; border-top: 1px solid var(--rail); }
+.hub-row:first-child { border-top: 0; padding-top: 0; }
+.hub-row h2 a { text-decoration: none; }
+.hub-row h2 a:hover { text-decoration: underline; text-decoration-color: var(--hook); text-decoration-thickness: 4px; text-underline-offset: 6px; }
+.hub-figure { display: grid; place-items: center; background: var(--mist); border-radius: var(--radius); aspect-ratio: 4 / 3; }
+.hub-figure img { width: 86%; height: auto; }
+.hub-types { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.hub-types a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: var(--mist); border-radius: var(--radius); text-decoration: none; font-weight: 500; font-size: 15px; }
+.hub-types a:hover { background: var(--hook); }
+.prose { display: grid; gap: 18px; }
+.prose p { font-size: 17px; line-height: 1.7; color: #2B2F33; max-width: 66ch; }
+.type-table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.type-table th, .type-table td { text-align: left; vertical-align: top; padding: 16px 24px 16px 0; border-bottom: 1px solid var(--rail); }
+.type-table thead th { border-bottom: 3px solid var(--ink); font-size: 15px; font-weight: 600; color: var(--steel); padding-bottom: 12px; }
+.type-table tbody th { font-family: var(--display); font-weight: 800; font-size: 26px; line-height: 1.05; width: 28%; }
+.type-table tbody th a { text-decoration: none; }
+.type-table tbody th a:hover { text-decoration: underline; text-decoration-color: var(--hook); text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.type-section { padding-block: clamp(64px, 7.5vw, 112px); background: linear-gradient(var(--rail), var(--rail)) center top / min(calc(100% - 2 * var(--gutter)), calc(var(--wrap) - 2 * var(--gutter))) 1px no-repeat; scroll-margin-top: calc(var(--header-h) + 16px); }
+.type-head { width: 100%; max-width: var(--wrap); margin-inline: auto; padding-inline: var(--gutter); display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px 64px; align-items: start; }
+.type-figure { margin: 0; background: var(--mist); border-radius: var(--radius); aspect-ratio: 4 / 3; display: grid; place-items: center; position: sticky; top: calc(var(--header-h) + 24px); }
+.type-figure img { width: 86%; height: auto; }
+.type-detail { width: 100%; max-width: var(--wrap); margin: 48px auto 0; padding-inline: var(--gutter); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px 64px; }
+.type-detail h3 { font-size: 15px; font-weight: 600; color: var(--steel); margin-bottom: 12px; }
+.use-list { list-style: none; border-top: 3px solid var(--ink); }
+.use-list li { padding: 12px 0; border-bottom: 1px solid var(--rail); font-size: 15.5px; color: #2B2F33; }
+.use-list b { font-weight: 600; color: var(--ink); display: block; }
+.options-list-1 { columns: 1; }
+
 /* Industries page -------------------------------------------------------- */
 .industry {
   display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 4fr) minmax(0, 4fr); gap: 32px 48px;
@@ -630,6 +659,8 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .spares-list { columns: 2; }
   .areas-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .product-hero { grid-template-columns: minmax(0, 1fr); }
+  .type-head { grid-template-columns: minmax(0, 1fr); }
+  .type-figure { position: static; max-width: 560px; }
 }
 
 @media (max-width: 760px) {
@@ -660,6 +691,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .spares-list { columns: 1; }
   .areas-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .uses { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .hub-row, .type-detail { grid-template-columns: minmax(0, 1fr); }
+  .type-table tbody th { width: auto; font-size: 22px; }
+  .type-table th, .type-table td { padding-right: 12px; font-size: 15px; }
   .options-list { columns: 1; }
   .spec-list div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }

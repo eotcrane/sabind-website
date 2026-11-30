@@ -13,10 +13,15 @@ industries.html   Industries
 areas.html        Areas we serve (Jamshedpur localities + Jharkhand + Barbil/Joda)
 service.html      Service and spares (AMC comparison, FAQ)
 contact.html      Contact us (enquiry form, map)
-*-jamshedpur.html 14 product pages, one per product, each targeting
-                  "[product] in Jamshedpur" (specs, local uses, options, FAQ,
-                  Product + FAQ schema). Linked from the catalogue, the home
-                  page selector and the industry pages.
+eot-cranes-jamshedpur.html             Hub: single girder, double girder, underslung
+goliath-gantry-cranes-jamshedpur.html  Hub: goliath, semi-goliath, cantilever goliath
+jib-cranes-jamshedpur.html             Hub: pillar jib, wall jib, wall travelling crane
+hoists-jamshedpur.html                 Hub: wire rope hoist, chain hoist, chain pulley block
+crane-components-jamshedpur.html       Hub: crane kit, trolley, winch, transfer trolley, lifting beam
+                  Each hub is one long page targeting "[family] in Jamshedpur",
+                  with every type as an anchored section (specs, local uses,
+                  options), a comparison table, how-to-choose, FAQ, and
+                  Product + FAQ schema for every type.
 404.html          Not-found page
 sitemap.xml       Submit this in Google Search Console
 robots.txt        Allows all crawlers, points to the sitemap
@@ -26,7 +31,7 @@ js/main.js        Menu, crane animation, product selector, filter, form checks
 fonts/            Big Shoulders Display and Hanken Grotesk (open licences included)
 images/           Product line drawings, favicon, logo.png, og-image.png (share preview)
 
-Product pages: the capacity, span and lift figures in the "At a glance"
+Hub pages: the capacity, span and lift figures in the "At a glance"
 tables are typical ranges for each product class. Check them against the
 manufacturer's current catalogue and correct any that differ.
 
