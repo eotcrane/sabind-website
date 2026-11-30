@@ -1,49 +1,72 @@
-SABIND VENTURES WEBSITE (UI)
-============================
+SABIND VENTURES WEBSITE
+=======================
 
-How to open
------------
-Unzip the folder and double-click index.html. It opens in Chrome, Edge or
-Firefox. No internet connection or installation is needed: fonts, drawings
-and scripts are all inside this folder.
+Live at: https://eotcrane.github.io/sabind-website/
+Source:  https://github.com/eotcrane/sabind-website (GitHub Pages, main branch)
 
-Folder structure
-----------------
-index.html          Home
-about.html          About us
-products.html       Products (with category filter)
-industries.html     Industries
-service.html        Service and spares
-contact.html        Contact us (enquiry form)
-css/style.css       All styles (colours and fonts are set at the top)
-js/main.js          Menu, crane animation, product selector, filter, form checks
-fonts/              Big Shoulders Display and Hanken Grotesk (open licence)
-images/products/    Line drawings of every product (SVG)
-images/favicon.svg  Browser tab icon
+Pages
+-----
+index.html        Home (main Jamshedpur landing page, with FAQ)
+about.html        About us
+products.html     Products (category filter)
+industries.html   Industries
+areas.html        Areas we serve (Jamshedpur localities + Jharkhand + Barbil/Joda)
+service.html      Service and spares (AMC comparison, FAQ)
+contact.html      Contact us (enquiry form, map)
+404.html          Not-found page
+sitemap.xml       Submit this in Google Search Console
+robots.txt        Allows all crawlers, points to the sitemap
 
-Replace these placeholders before going live
---------------------------------------------
-Search all files for these and replace them with Sabind's real details:
-  +91 XXXXX XXXXX          phone numbers (also tel:+910000000000 in links)
+css/style.css     All styles. Colours and fonts are set at the top.
+js/main.js        Menu, crane animation, product selector, filter, form checks
+fonts/            Big Shoulders Display and Hanken Grotesk (open licences included)
+images/           Product line drawings, favicon, logo.png, og-image.png (share preview)
+
+Local SEO built in
+------------------
+- Titles, H1s and descriptions target "crane / hoist / EOT crane in Jamshedpur"
+  and the Adityapur, Gamharia and nearby searches.
+- LocalBusiness schema (JSON-LD) on every page with Jamshedpur address region,
+  service areas and the product catalogue; FAQPage schema on Home and Service;
+  BreadcrumbList on every page.
+- Canonical URLs, Open Graph share image, geo meta tags, sitemap, robots.
+- One "Authorised dealer" credit in the footer; the manufacturer is otherwise
+  referred to as "our OEM partner".
+
+REPLACE THESE PLACEHOLDERS BEFORE ASKING GOOGLE TO INDEX
+---------------------------------------------------------
+Search every .html file for these and replace them (a find-and-replace across
+the folder does it in one pass):
+
+  +91 XXXXX XXXXX          display phone number (all pages)
+  tel:+910000000000        click-to-call links
+  +91-XXXXX-XXXXX          phone inside the JSON-LD schema
+  91XXXXXXXXXX             WhatsApp number in the wa.me links (country code, no +)
   info@yourdomain.in       general email
   sales@yourdomain.in      sales email
   service@yourdomain.in    service email
-  Office address           office address (footer and contact page)
+  Office address line 1    street address (footer, contact page, schema)
+  Office address line 2
   "Add Sabind's founding year..."   history line on about.html
 
-Logo: the hook-in-a-square mark is a stand-in. Replace the <svg class="brand-mark">
-in each page header and footer with Sabind's real logo.
+contact.html: replace the map iframe's q=Jamshedpur,+Jharkhand with the office
+address or Google Maps pin so the map shows the exact location.
 
-Before publishing
------------------
-1. The enquiry form checks the fields and shows a confirmation, but it does not
-   send email yet. Connect it to your email service, CRM or website backend
-   (js/main.js, look for "UI only").
-2. Real photos can be added alongside the drawings later (images/ folder).
+Logo: the hook mark is a stand-in. Replace <svg class="brand-mark"> in each
+header and footer, plus images/favicon.svg and images/logo.png.
 
-Colours
--------
-White  #FFFFFF   page background
-Black  #000000   text
-Yellow #FFC20E   crane hook yellow, buttons and highlights
-Steel  #5F666D   secondary text
+THREE THINGS THAT WILL ACTUALLY MAKE IT RANK IN JAMSHEDPUR
+----------------------------------------------------------
+1. Own domain (e.g. sabindventures.in) pointed at this GitHub Pages site.
+   A github.io address will not rank for local terms. Once bought, change
+   BASE in the canonical/og/schema/sitemap URLs (one find-and-replace of
+   "https://eotcrane.github.io/sabind-website/").
+2. Google Business Profile for "Sabind Ventures Pvt. Ltd." at the Jamshedpur
+   office, category "Crane dealer" / "Material handling equipment supplier",
+   with the website link, photos and the same phone number as the site.
+   Ask customers in Jamshedpur for reviews.
+3. Google Search Console: verify the domain, submit sitemap.xml.
+
+The enquiry form validates and shows a confirmation but does not send email
+yet. Connect it to an email service, CRM or form backend before launch
+(js/main.js, look for "UI only").
