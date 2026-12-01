@@ -11,7 +11,6 @@ about.html        About us
 products.html     Products (category filter)
 industries.html   Industries
 areas.html        Areas we serve (Jamshedpur localities + Jharkhand + Barbil/Joda)
-service.html      Service and spares (AMC comparison, FAQ)
 contact.html      Contact us (enquiry form, map)
 eot-cranes-jamshedpur.html             Hub: single girder, double girder, underslung
 goliath-gantry-cranes-jamshedpur.html  Hub: goliath, semi-goliath, cantilever goliath
@@ -23,7 +22,7 @@ crane-components-jamshedpur.html       Hub: crane kit, trolley, winch, transfer 
                   options), a comparison table, how-to-choose, FAQ, and
                   Product + FAQ schema for every type.
 404.html          Not-found page
-sitemap.xml       Submit this in Google Search Console
+sitemap.xml       Submit this in Google Search Console (11 pages)
 robots.txt        Allows all crawlers, points to the sitemap
 
 css/style.css     All styles. Colours and fonts are set at the top.
@@ -40,7 +39,7 @@ Local SEO built in
 - Titles, H1s and descriptions target "crane / hoist / EOT crane in Jamshedpur"
   and the Adityapur, Gamharia and nearby searches.
 - LocalBusiness schema (JSON-LD) on every page with Jamshedpur address region,
-  service areas and the product catalogue; FAQPage schema on Home and Service;
+  service areas and the product catalogue; FAQPage schema on Home and every hub page;
   BreadcrumbList on every page.
 - Canonical URLs, Open Graph share image, geo meta tags, sitemap, robots.
 - One "Authorised dealer" credit in the footer; the manufacturer is otherwise
@@ -51,7 +50,7 @@ CONTACT DETAILS IN THE SITE
 Address : 307, 3rd Floor, Ashiana Trade Centre, Adityapur, Jamshedpur,
           Jharkhand 831013 (footer, contact page, LocalBusiness schema)
 Phone   : +91 94313 01912 (sales; the only number shown on the site, also
-          used for the WhatsApp links and the click-to-call links)
+          used for the click-to-call links). No WhatsApp on the site.
 No separate service number and no email address are shown. To add an
 email later, add a line to the footer office block, the contact page
 "Sales" block and the "email" field of the LocalBusiness schema.
