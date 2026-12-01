@@ -46,24 +46,22 @@ Local SEO built in
 - One "Authorised dealer" credit in the footer; the manufacturer is otherwise
   referred to as "our OEM partner".
 
-REPLACE THESE PLACEHOLDERS BEFORE ASKING GOOGLE TO INDEX
----------------------------------------------------------
-Search every .html file for these and replace them (a find-and-replace across
-the folder does it in one pass):
+CONTACT DETAILS IN THE SITE
+---------------------------
+Address : 307, 3rd Floor, Ashiana Trade Centre, Adityapur, Jamshedpur,
+          Jharkhand 831013 (footer, contact page, LocalBusiness schema)
+Phone   : +91 94313 01912 (sales; the only number shown on the site, also
+          used for the WhatsApp links and the click-to-call links)
+No separate service number and no email address are shown. To add an
+email later, add a line to the footer office block, the contact page
+"Sales" block and the "email" field of the LocalBusiness schema.
 
-  +91 XXXXX XXXXX          display phone number (all pages)
-  tel:+910000000000        click-to-call links
-  +91-XXXXX-XXXXX          phone inside the JSON-LD schema
-  91XXXXXXXXXX             WhatsApp number in the wa.me links (country code, no +)
-  info@yourdomain.in       general email
-  sales@yourdomain.in      sales email
-  service@yourdomain.in    service email
-  Office address line 1    street address (footer, contact page, schema)
-  Office address line 2
-  "Add Sabind's founding year..."   history line on about.html
+Still to fill in: the history line on about.html ("Add Sabind's founding
+year...").
 
-contact.html: replace the map iframe's q=Jamshedpur,+Jharkhand with the office
-address or Google Maps pin so the map shows the exact location.
+contact.html: the map iframe points at Ashiana Trade Centre, Adityapur.
+If Google shows the wrong building, replace q=... with the Google Maps
+pin of the office.
 
 Logo: the hook mark is a stand-in. Replace <svg class="brand-mark"> in each
 header and footer, plus images/favicon.svg and images/logo.png.
