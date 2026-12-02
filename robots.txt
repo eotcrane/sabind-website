@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eotcrane.github.io/sabind-website/sitemap.xml
+Sitemap: https://sabind.in/sitemap.xml
