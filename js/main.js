@@ -262,6 +262,10 @@
         .then(function (data) {
           if (!data || !data.success) { fail(); return; }
           done();
+          // Count the enquiry in Google Analytics (no personal details are sent).
+          if (typeof window.gtag === "function") {
+            window.gtag("event", "generate_lead", { form_name: "enquiry", product: productText });
+          }
           form.hidden = true;
           success.hidden = false;
           success.focus();
