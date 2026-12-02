@@ -209,10 +209,64 @@
         firstBad.focus();
         return;
       }
-      // UI only: connect this to your email service or CRM when the site goes live.
-      form.hidden = true;
-      success.hidden = false;
-      success.focus();
+      // Email the enquiry to sales@sabind.in through Web3Forms.
+      var btn = form.querySelector('button[type="submit"]');
+      var err = form.querySelector("[data-form-error]");
+      if (!err) {
+        err = document.createElement("p");
+        err.setAttribute("data-form-error", "");
+        err.setAttribute("role", "alert");
+        err.style.cssText = "color:#b00020;margin:16px 0 0;font-weight:600";
+        err.hidden = true;
+        form.appendChild(err);
+      }
+      var val = function (name) {
+        var el = form.elements[name];
+        return el && el.value ? el.value.trim() : "";
+      };
+      var productEl = form.elements.product;
+      var productText = productEl && productEl.selectedIndex >= 0
+        ? productEl.options[productEl.selectedIndex].text.trim() : val("product");
+      var payload = {
+        access_key: "9b9d0a86-ed7b-4fed-889d-abf8d0513a56",
+        subject: "Website enquiry: " + productText + " - " + val("company"),
+        from_name: "sabind.in enquiry form",
+        name: val("name"),
+        company: val("company"),
+        phone: val("phone"),
+        email: val("email"),
+        plant_location: val("location"),
+        requirement: productText,
+        capacity_tonnes: val("capacity"),
+        span_metres: val("span"),
+        lift_height_metres: val("lift"),
+        message: val("message")
+      };
+      var label = btn ? btn.textContent : "";
+      if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
+      err.hidden = true;
+      var done = function () {
+        if (btn) { btn.disabled = false; btn.textContent = label; }
+      };
+      var fail = function () {
+        done();
+        err.textContent = "Sorry, your enquiry could not be sent. Please try again, or call +91 94313 01912.";
+        err.hidden = false;
+      };
+      fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (!data || !data.success) { fail(); return; }
+          done();
+          form.hidden = true;
+          success.hidden = false;
+          success.focus();
+        })
+        .catch(fail);
     });
 
     var again = document.querySelector("[data-form-reset]");
