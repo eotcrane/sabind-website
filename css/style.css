@@ -710,3 +710,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 @media print {
   .site-header, .topbar, .wa-button, .cta-band, .menu-toggle, .titleblock .replay, .map-embed { display: none; }
 }
+
+/* Email link beside the phone number */
+.topbar-contact { display: flex; align-items: center; gap: 24px; }
+.contact-block a.big[href^="mailto:"] { font-size: 26px; overflow-wrap: anywhere; }
